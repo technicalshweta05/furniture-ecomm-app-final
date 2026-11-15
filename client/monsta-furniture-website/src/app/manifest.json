@@ -1,0 +1,20 @@
+{
+  "name": "Monsta Furniture",
+  "short_name": "Monsta",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c89b72",
+  "icons": [
+    {
+      "src": "https://wscubetech.co/Assignments/furniture/public/frontend/img/favicon.ico",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://wscubetech.co/Assignments/furniture/storage/app/public/uploads/images/company-profile/logo/cccfbdab-3bec-439f-88b9-5694698cd302-1670132652.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
